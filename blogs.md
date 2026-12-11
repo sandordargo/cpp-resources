@@ -27,6 +27,7 @@ Here are some blogs I like. I separate them in two parts. First there are the ac
 - [Mathieu Ropert's blog](https://mropert.github.io/)
 - [My Very Best AI Slop](https://www.vinniefalco.com/)
 - [Deep Engineering Blog](https://deepengineering.net/t/c)
+- [C++ tips and tricks](https://sqglobe.com/)
 - [Victor Zverovich's Blog](https://vitaut.net/)
   
 ## Blogs that haven't been udpated for at least 6 months
