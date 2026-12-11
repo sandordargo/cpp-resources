@@ -6,7 +6,9 @@ The books are organized by different topics, than by alphabetical order
 - [A Tour of C++ by Bjarne Stroustrup](https://amzn.to/30GrCB8)
 - [API Design for C++ by Martin Reddy](https://amzn.to/2UNqUP4)
 - [C++ Best Practices by Jason Turner](https://leanpub.com/cppbestpractices)
+- [C++ Brain Teasers by Anders Schau Knatten](https://amzn.to/3Nuj5bG)
 - [C++ Crash Course: A Fast-Paced Introduction by Josh Lospinoso](https://nostarch.com/cppcrashcourse)
+- [C++ Software Design by Klaus Iglberger](https://link.amazon/B04GNVQVM)
 - [C++: The Comprehensive Guide to Mastering Modern C++](https://amzn.to/4lb84LG)
 - [C++17 - The Complete Guide: First Edition by Nicolai M. Josuttis](https://amzn.to/2YGN0n9)
 - [Effective Modern C++ by Scott Meyers](https://amzn.to/2Y3tySC)
@@ -18,12 +20,10 @@ The books are organized by different topics, than by alphabetical order
 - [Beautiful C++: 30 Core Guidelines for Writing Clean, Safe and Fast Code by J. Guy Davidson and Kate Gregory](https://www.amazon.com/Beautiful-Core-Guidelines-Writing-Clean/dp/0137647840?&_encoding=UTF8&tag=sandordargo-20&linkCode=ur2&linkId=4a574de3a8d52ce616b3bdddd26e0c8c&camp=1789&creative=9325)
 - [Learning C++](https://www.manning.com/books/learning-c-plus-plus))
 
-
 ## The Standard Library
 - [Effective STL by Scott Meyers](https://amzn.to/3sER2uZ)
 - [Mastering the C++17 STL by Arthur O'Dwyer](https://amzn.to/2MJEP7o)
 - [The C++ Standard Library: A Tutorial and Reference by Nicolai M. Josuttis](https://amzn.to/30NxKYC)
-
 
 ## Generic programming
 - [C++ Concepts by Sandor Dargo](https://leanpub.com/cppconcepts/)
@@ -37,4 +37,5 @@ The books are organized by different topics, than by alphabetical order
 - [Functional Programming in C++ by Ivan Cukic](https://amzn.to/2YHj0Yz)
 
 ## Optimization
+- [Memory Management in C++ by Patrice Roy](https://link.amazon/B0hCQVMgW)
 - [Optimized C++ by Kurt Guntheroth](https://amzn.to/2BdF58P)
